@@ -50,12 +50,29 @@ O arquivo index.js contém:
 - Sistema de pontuação e declaração de vencedor
 
 
+## 🛠️ Tecnologias Utilizadas
+- **Node.js**: Ambiente de execução JavaScript no lado do servidor.
+- **JavaScript (ES6+)**: Utilização de recursos modernos como:
+    - **Async/Await**: Para gerenciamento de processos assíncronos.
+    - **Arrow Functions**: Para declaração de funções de forma concisa.
+    - **Template Literals**: Para concatenação de strings com variáveis de forma legível.
+    - **Objetos Literais**: Para estruturação dos personagens e seus atributos.
+
+
 ## ▶️ Como executar
 
-```bash
-npm install
-node src/index.js
-```
+1. Clone o repositório:
+   `git clone https://github.com/giliardolv/mario-kart-race-simulator.git`
+2. Entre na pasta:
+   `cd mario-kart-race-simulator`
+3. Execute o jogo:
+   `node src/index.js`
+
+## 🧪 Conceitos Praticados
+- **Async/Await**: Gerenciamento de fluxo assíncrono para simular as rodadas.
+- **Self-Invoking Functions (IIFE)**: Para iniciar o motor do jogo automaticamente.
+- **Math Control**: Manipulação de aleatoriedade e arredondamentos.
+- **Lógica de Predicados**: Condicionais complexas para regras de pontuação e confronto.
 
 
 ## 🚀 Planejamento de melhorias futuras
