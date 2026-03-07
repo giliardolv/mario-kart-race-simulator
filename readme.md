@@ -16,13 +16,6 @@ Este projeto foi evoluído de um script linear para uma aplicação organizada e
     - **CONFRONTO** → Dado (1–6) + Poder (vencedores retiram pontos dos oponentes).
 
 
-
-## 🛠️ Tecnologias utilizadas
-
-- Node.js
-- JavaScript (ES6+)
-- Node.js Readline API (CLI Interaction)
-
 ## 💡 Conceitos aplicados neste projeto
 
 Este projeto serviu como prática e consolidação de diversos conceitos de JavaScript e Node.js:
@@ -64,6 +57,7 @@ mario_kart/
 
 ## 🛠️ Tecnologias Utilizadas
 - **Node.js**: Ambiente de execução JavaScript no lado do servidor.
+- **Node.js Readline**: API do Node.js para ler entrada do usuário no terminal.
 - **JavaScript (ES6+)**: Utilização de recursos modernos como:
     - **Async/Await**: Para gerenciamento de processos assíncronos.
     - **Arrow Functions**: Para declaração de funções de forma concisa.
