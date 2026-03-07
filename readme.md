@@ -49,7 +49,7 @@ mario_kart/
 
 - **ES Modules (ESM)**: Organização profissional com *import/export*.
 
-- **Promises "na raça"**: Implementação de uma interface CLI assíncrona para capturar inputs sem interromper o fluxo do Node.js.
+- **Promises**: Implementação de uma interface CLI assíncrona para capturar inputs sem interromper o fluxo do Node.js.
 
 - **Validação de Dados**: Uso de laços *while* e verificações *NaN* para garantir que a aplicação não quebre com entradas inválidas.
 
