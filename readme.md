@@ -4,8 +4,6 @@ Simulador de corrida inspirado no universo de Mario Kart, desenvolvido em Node.j
 
 Este projeto foi evoluído de um script linear para uma aplicação organizada em camadas, utilizando conceitos modernos de JavaScript para criar uma experiência interativa no terminal.
 
-
-
 ## 🎮 Funcionalidades e Modos de Jogo
 
 - **Interatividade Real:** Seleção de modos e personagens via input do usuário.
@@ -58,7 +56,7 @@ mario_kart/
 
 - **ES Modules (ESM)**: Organização profissional com *import/export*.
 
-- **Promises "na raça**": Implementação de uma interface CLI assíncrona para capturar inputs sem interromper o fluxo do Node.js.
+- **Promises "na raça"**: Implementação de uma interface CLI assíncrona para capturar inputs sem interromper o fluxo do Node.js.
 
 - **Validação de Dados**: Uso de laços *while* e verificações *NaN* para garantir que a aplicação não quebre com entradas inválidas.
 
@@ -75,11 +73,10 @@ mario_kart/
 
 ## ▶️ Como executar
 
-<<<<<<< HEAD
 1. Clone o repositório
 
 ```bash
-git clone https://github.com/giliardolv/mario-kart-race-simulator
+git clone https://github.com/giliardolv/mario-kart-race-simulator.git
 ```
 
 2. Entre na pasta
@@ -93,20 +90,6 @@ cd mario-kart-race-simulator
 ```bash
 node src/index.js
 ```
-=======
-1. Clone o repositório:
-   `git clone https://github.com/giliardolv/mario-kart-race-simulator.git`
-2. Entre na pasta:
-   `cd mario-kart-race-simulator`
-3. Execute o jogo:
-   `node src/index.js`
-
-## 🧪 Conceitos Praticados
-- **Async/Await**: Gerenciamento de fluxo assíncrono para simular as rodadas.
-- **Self-Invoking Functions (IIFE)**: Para iniciar o motor do jogo automaticamente.
-- **Math Control**: Manipulação de aleatoriedade e arredondamentos.
-- **Lógica de Predicados**: Condicionais complexas para regras de pontuação e confronto.
->>>>>>> 079adb6ed8a72d547b52aef6b9a9ca7eac6f1536
 
 
 
@@ -129,10 +112,5 @@ Este projeto foi desenvolvido como prática de estudo a partir de uma aula do bo
 A proposta original e a ideia base da lógica pertencem ao instrutor **Felipe Aguiar**. A versão atual reflete melhorias autorais focadas em organização de código, experiência do usuário (UX) e arquitetura modular.
 
 Repositório original utilizado como referência:
-<<<<<<< HEAD
-[formacao-nodejs](https://github.com/digitalinnovationone/formacao-nodejs/tree/main/03-projeto-mario-kart)
-=======
-[formacao-nodejs](https://github.com/digitalinnovationone/formacao-nodejs/tree/main/03-projeto-mario-kart)
 
-Instrutor: Felipe Aguiar
->>>>>>> 079adb6ed8a72d547b52aef6b9a9ca7eac6f1536
+[formacao-nodejs](https://github.com/digitalinnovationone/formacao-nodejs/tree/main/03-projeto-mario-kart)
