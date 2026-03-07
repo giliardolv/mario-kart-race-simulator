@@ -1,82 +1,108 @@
 # 🏁 Mario Kart Race Simulator (Node.js)
 
-Simulador de corrida inspirado no universo de Mario Kart, desenvolvido em Node.js com foco em lógica de jogo e manipulação de regras baseadas em atributos.
+Simulador de corrida inspirado no universo de Mario Kart, desenvolvido em Node.js com foco em **arquitetura modular**, **programação assíncrona** e **interatividade via CLI**.
 
-O projeto executa uma corrida automática entre personagens, utilizando sistema de rodadas, sorteio de blocos e cálculo de pontuação com base em atributos individuais.
-
-
-
-## 🎮 Como o jogo funciona
-
-- A corrida possui 5 rodadas.
-
-- A cada rodada é sorteado aleatoriamente um tipo de bloco:
-
-    - **RETA** → dado (1–6) + Velocidade
-
-    - **CURVA** → dado (1–6) + Manobrabilidade
-
-    - **CONFRONTO** → dado (1–6) + Poder
-
-- No confronto, o jogador com menor resultado perde 1 ponto.
-
-- A pontuação nunca pode ser negativa.
-
-- Ao final das rodadas, vence quem tiver mais pontos.
+Este projeto foi evoluído de um script linear para uma aplicação organizada em camadas, utilizando conceitos modernos de JavaScript para criar uma experiência interativa no terminal.
 
 
-## 🧠 Estrutura do Código
 
-O projeto foi iniciado com npm init e possui a seguinte organização:
+## 🎮 Funcionalidades e Modos de Jogo
+
+- **Interatividade Real:** Seleção de modos e personagens via input do usuário.
+- **Modos de Jogo:**
+    - **Solo:** O jogador escolhe seu personagem e o sistema sorteia um bot aleatório (com lógica para evitar duplicidade).
+    - **Duo:** Dois jogadores podem competir escolhendo seus próprios personagens no mesmo terminal.
+- **Dinâmica de Corrida:** 5 rodadas com sorteio de blocos dinâmicos:
+    - **RETA** → Dado (1–6) + Velocidade
+    - **CURVA** → Dado (1–6) + Manobrabilidade
+    - **CONFRONTO** → Dado (1–6) + Poder (vencedores retiram pontos dos oponentes).
+
+
+
+## 🛠️ Tecnologias utilizadas
+
+- Node.js
+- JavaScript (ES6+)
+- Node.js Readline API (CLI Interaction)
+
+## 💡 Conceitos aplicados neste projeto
+
+Este projeto serviu como prática e consolidação de diversos conceitos de JavaScript e Node.js:
+
+- Uso de async/await em aplicações CLI
+- Organização de código em módulos
+- Manipulação de entrada de usuário no Node.js (readline)
+- Validação de dados em loops interativos
+- Separação de responsabilidades na arquitetura
+
+
+## 🧠 Arquitetura do Projeto
+
+Para seguir padrões de mercado e facilitar a manutenção, o projeto foi refatorado em uma estrutura modular:
 
 ```bash
 mario_kart/
-│
-├── package.json
-└── src/
-    └── index.js
+├── src/
+│   ├── core/
+│   │   └── engine.js      # Motor da corrida (regras, cálculos e confrontos).
+│   ├── data/
+│   │   └── characters.js  # Dados dos personagens (Velocidade, Manobrabilidade, Poder).
+│   ├── utils/
+│   │   ├── cli.js         # Promisificação do 'readline' para inputs assíncronos.
+│   │   └── setPerson.js   # Lógica de seleção, validação e sorteio de pilotos.
+│   └── index.js           # Ponto de entrada (Orquestrador do Jogo).
+└── package.json           # Configuração do projeto (ESM habilitado).
 ```
 
-O arquivo index.js contém:
+**Destaques Técnicos**
 
-- Definição dos personagens e seus atributos
+- **ES Modules (ESM)**: Organização profissional com *import/export*.
 
-- Função de rolagem de dado
+- **Promises "na raça**": Implementação de uma interface CLI assíncrona para capturar inputs sem interromper o fluxo do Node.js.
 
-- Função de sorteio de bloco
+- **Validação de Dados**: Uso de laços *while* e verificações *NaN* para garantir que a aplicação não quebre com entradas inválidas.
 
-- Lógica principal da corrida
-
-- Sistema de pontuação e declaração de vencedor
 
 
 ## ▶️ Como executar
 
+1. Clone o repositório
+
 ```bash
-npm install
+git clone https://github.com/giliardolv/mario-kart-race-simulator
+```
+
+2. Entre na pasta
+
+```bash
+cd mario-kart-race-simulator
+```
+
+3. Execute o jogo
+
+```bash
 node src/index.js
 ```
 
 
-## 🚀 Planejamento de melhorias futuras
 
-- Implementar escolha de personagem via input do usuário
+## 🚀 Features
 
-- Separar lógica do jogo em módulos
+- [x] **Modularização**: Separação total da lógica de motor, dados e interface.
 
-- Criar modo interativo no terminal
+- [x] **Input Assíncrono**: Criação de função *ask* baseada em Promises para interação no terminal.
 
-- Adicionar testes automatizados
+- [x] **Sistema de Validação**: Implementação de filtros para impedir personagens duplicados e escolhas inexistentes.
+
+- [x] **Tratamento de Fluxo**: Uso de *try/catch/finally* para gerenciar o encerramento seguro do processo.
 
 
 
 ## 🙏 Créditos
 
-Este projeto foi desenvolvido como prática de estudo a partir de uma aula do bootcamp de Node.js da DIO (Digital Innovation One).
+Este projeto foi desenvolvido como prática de estudo a partir de uma aula do bootcamp de Node.js da **DIO (Digital Innovation One)**.
 
-A proposta original e a ideia base da lógica do jogo pertencem ao instrutor responsável pela aula.
+A proposta original e a ideia base da lógica pertencem ao instrutor **Felipe Aguiar**. A versão atual reflete melhorias autorais focadas em organização de código, experiência do usuário (UX) e arquitetura modular.
 
 Repositório original utilizado como referência:
 [formacao-nodejs](https://github.com/digitalinnovationone/formacao-nodejs/tree/main/03-projeto-mario-kart)
-
-Instrutor: Felipe Aguiar
