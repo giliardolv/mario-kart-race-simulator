@@ -64,8 +64,18 @@ mario_kart/
 
 
 
+## 🛠️ Tecnologias Utilizadas
+- **Node.js**: Ambiente de execução JavaScript no lado do servidor.
+- **JavaScript (ES6+)**: Utilização de recursos modernos como:
+    - **Async/Await**: Para gerenciamento de processos assíncronos.
+    - **Arrow Functions**: Para declaração de funções de forma concisa.
+    - **Template Literals**: Para concatenação de strings com variáveis de forma legível.
+    - **Objetos Literais**: Para estruturação dos personagens e seus atributos.
+
+
 ## ▶️ Como executar
 
+<<<<<<< HEAD
 1. Clone o repositório
 
 ```bash
@@ -83,6 +93,20 @@ cd mario-kart-race-simulator
 ```bash
 node src/index.js
 ```
+=======
+1. Clone o repositório:
+   `git clone https://github.com/giliardolv/mario-kart-race-simulator.git`
+2. Entre na pasta:
+   `cd mario-kart-race-simulator`
+3. Execute o jogo:
+   `node src/index.js`
+
+## 🧪 Conceitos Praticados
+- **Async/Await**: Gerenciamento de fluxo assíncrono para simular as rodadas.
+- **Self-Invoking Functions (IIFE)**: Para iniciar o motor do jogo automaticamente.
+- **Math Control**: Manipulação de aleatoriedade e arredondamentos.
+- **Lógica de Predicados**: Condicionais complexas para regras de pontuação e confronto.
+>>>>>>> 079adb6ed8a72d547b52aef6b9a9ca7eac6f1536
 
 
 
@@ -105,4 +129,10 @@ Este projeto foi desenvolvido como prática de estudo a partir de uma aula do bo
 A proposta original e a ideia base da lógica pertencem ao instrutor **Felipe Aguiar**. A versão atual reflete melhorias autorais focadas em organização de código, experiência do usuário (UX) e arquitetura modular.
 
 Repositório original utilizado como referência:
+<<<<<<< HEAD
 [formacao-nodejs](https://github.com/digitalinnovationone/formacao-nodejs/tree/main/03-projeto-mario-kart)
+=======
+[formacao-nodejs](https://github.com/digitalinnovationone/formacao-nodejs/tree/main/03-projeto-mario-kart)
+
+Instrutor: Felipe Aguiar
+>>>>>>> 079adb6ed8a72d547b52aef6b9a9ca7eac6f1536
